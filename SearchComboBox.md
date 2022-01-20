@@ -21,4 +21,17 @@ Example: `setSearchBy(Person::getName)` will filter persons by their name.
 
 ### `setSearchByProperty(Collection<Function<T, ObservableValue<String>>> functions)`
 Also `setSearchByProperty(Function<T, ObservableValue<String>> function, Function<T, ObservableValue<String>>... functions)`\
-Same as `setSearchBy` but with Observable string value.
+Same as `setSearchBy` but with Observable String value.
+
+### `setNameBy(Function<T, String> function)`
+Specify how elements will be named. One-liner method to be used instead of manually customizing string converter.\
+If names are supposed to change in runtime, use `setSearchByProperty`.
+
+### `setSearchByProperty(Collection<Function<T, ObservableValue<String>>> function)`
+Same as `setNameBy` but using Observable String value guarantee that changes in those values will be immediately represented in ComboBox. 
+
+### `setNameAndSearchBy(Function<T, String> function)`
+Short way to call `setNameBy` and `setSearchBy` with the same argument.
+
+### `setNameAndSearchByProperty(Function<T, ObservableValue<String>> function)`
+Short way to call `setNameByProperty` and `setSearchByProperty` with the same argument.
