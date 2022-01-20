@@ -1,1 +1,1 @@
-FxExLib is a collection of JavaFX widgets.
+FxExLib is a collection of custom JavaFX widgets.
