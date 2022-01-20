@@ -32,8 +32,8 @@ Same as `setSearchBy` but with Observable String value.
 Specify how elements will be named. One-liner method to be used instead of manually customizing string converter.\
 If names are supposed to change in runtime, use `setSearchByProperty`.
 
-### setSearchByProperty
-`setSearchByProperty(Collection<Function<T, ObservableValue<String>>> function)`\
+### setNameByProperty
+`setNameByProperty(Collection<Function<T, ObservableValue<String>>> function)`\
 Same as `setNameBy` but using Observable String value guarantee that changes in those values will be immediately represented in ComboBox. 
 
 ### setNameAndSearchBy
