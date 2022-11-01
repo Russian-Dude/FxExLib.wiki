@@ -17,3 +17,13 @@ Builder methods:
 * `searchByProperty(Function<T, ObservableValue<String>> function)` - same as searchBy but with Observable String value
 * `addOption(Consumer<E> option)` - a function that will be applied to every created wrapper
 * `get()` - construct new SelectorContainer
+
+# With text field
+
+![selector_container_with_text_field](https://user-images.githubusercontent.com/70916741/199359280-d31ac04b-56e8-4d50-89c6-ab137dee114a.png)
+
+Same as [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) but with an additional text field. To start building a new container, call `SelectorContainer.withTextField(myListOfElements)`.
+
+Builder methods:
+* All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder
+* `sizePercentages(double comboBox, double textField)` - relative sizes of combo boxes to text fields
