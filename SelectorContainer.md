@@ -32,6 +32,20 @@ Builder methods:
 
 ![selector_container_with_percents](https://user-images.githubusercontent.com/70916741/199360431-59a20476-42d6-4845-9ad5-cfca49d389ff.png)
 
-Same as [with text field](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#with-text-field) but the text fields always have a `%` sign and only numbers are available to type in. Also, wrappers have `getPercents` and `getCoefficient` methods.
+Same as [with text field](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#with-text-field) but the text fields always have a `%` sign and only numbers are available to type in. Also, wrappers have `getPercents` and `getCoefficient` methods. To start building a new container, call `SelectorContainer.withPercents(myListOfElements)`.
 
-# 
+# With auto-completion text field
+
+![selector_container_with_auto_text_field](https://user-images.githubusercontent.com/70916741/199361918-cd1aa130-75aa-45b0-bc72-62627dd32f1f.png)
+
+Same as [with text field](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#with-text-field) but instead of regular `TextField` uses [AutocompletionTextField](https://github.com/Russian-Dude/FxExLib/wiki/AutocompletionTextField). To start building a new container, call `SelectorContainer.withAutocompletionTextField(myListOfElements, myListOfAutocompletion)`.
+
+Builder methods:
+* All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder
+* All methods from the [container with text fields](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#with-text-field) builder
+* `textFieldType(AutocompletionTextField.Type type)` - should autocompletion complete every word or full string and how (see [AutocompletionTextField](https://github.com/Russian-Dude/FxExLib/wiki/AutocompletionTextField))
+* `wordsDelimiter(String regex)` - delimiter for words if textFieldType equals `WORDS`
+* `textFieldNameBy(Function<V, String> function)` - function to convert autocompletion list to string (see [AutocompletionTextField](https://github.com/Russian-Dude/FxExLib/wiki/AutocompletionTextField))
+* `textFieldNameByProperty(Function<V, ObservableValue<String>> function)` - same as textFieldNameBy but with Observable String value
+* `textFieldDescription(Function<V, String> function)` - adds a description to every element in the auto-completion popup (see [AutocompletionTextField](https://github.com/Russian-Dude/FxExLib/wiki/AutocompletionTextField))
+* `textFieldDescriptionByProperty(Function<V, ObservableValue<String>> function)` - same as textFieldDescription but with Observable String value
