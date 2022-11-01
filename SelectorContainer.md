@@ -27,3 +27,11 @@ Same as [simple container](https://github.com/Russian-Dude/FxExLib/wiki/Selector
 Builder methods:
 * All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder
 * `sizePercentages(double comboBox, double textField)` - relative sizes of combo boxes to text fields
+
+# With percents
+
+![selector_container_with_percents](https://user-images.githubusercontent.com/70916741/199360431-59a20476-42d6-4845-9ad5-cfca49d389ff.png)
+
+Same as [with text field](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#with-text-field) but the text fields always have a `%` sign and only numbers are available to type in. Also, wrappers have `getPercents` and `getCoefficient` methods.
+
+# 
