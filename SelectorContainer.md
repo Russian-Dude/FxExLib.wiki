@@ -71,3 +71,8 @@ Builder methods:
 * All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder
 * `propertiesButtonOptions(Consumer<Button> customize)` - a function that will be applied to the properties button of every created wrapper
 * `stageOptions` and `stageStyle` - customize properties window
+
+# With custom wrapper
+
+To create a custom wrapper implement the `SelectorElementNode` interface. Wrapper also must extend `Node`.
+To create SelectorContainer with a custom wrapper simply call the constructor and pass the elements list and the supplier function that will be used to create your custom element wrappers.
