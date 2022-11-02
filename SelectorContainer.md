@@ -60,3 +60,14 @@ Builder methods:
 * All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder
 * All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder with "secondBox" prefix
 * `sizePercentages(double mainBox, double secondBox)` - relative sizes of combo boxes to each other
+
+# With properties window
+
+![selector_container_with_properties_window](https://user-images.githubusercontent.com/70916741/199365027-7bfaea25-af24-4f27-819d-b3a7c2da46b6.png)
+
+Same as [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) but with an additional button to open a new window. To start building a new container, call `SelectorContainer.withPropertiesWindow(myListOfElements, propertiesNodeSupplier)`.
+
+Builder methods:
+* All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder
+* `propertiesButtonOptions(Consumer<Button> customize)` - a function that will be applied to the properties button of every created wrapper
+* `stageOptions` and `stageStyle` - customize properties window
