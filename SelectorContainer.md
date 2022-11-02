@@ -49,3 +49,14 @@ Builder methods:
 * `textFieldNameByProperty(Function<V, ObservableValue<String>> function)` - same as textFieldNameBy but with Observable String value
 * `textFieldDescription(Function<V, String> function)` - adds a description to every element in the auto-completion popup (see [AutocompletionTextField](https://github.com/Russian-Dude/FxExLib/wiki/AutocompletionTextField))
 * `textFieldDescriptionByProperty(Function<V, ObservableValue<String>> function)` - same as textFieldDescription but with Observable String value
+
+# With two Combo Boxes
+
+![selector_container_two_combo_boxes](https://user-images.githubusercontent.com/70916741/199364100-1bb447af-9d11-4689-b2c5-e3e1a7ab61ba.png)
+
+Same as [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) but with an additional [SearchComboBox](https://github.com/Russian-Dude/FxExLib/wiki/SearchComboBox). To start building a new container, call `SelectorContainer.withTwoComboBoxes(myMainListOfElements, secondCollection)`.
+
+Builder methods:
+* All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder
+* All methods from the [simple container](https://github.com/Russian-Dude/FxExLib/wiki/SelectorContainer#simple) builder with "secondBox" prefix
+* `sizePercentages(double mainBox, double secondBox)` - relative sizes of combo boxes to each other
